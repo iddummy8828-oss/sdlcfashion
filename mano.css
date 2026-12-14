@@ -1,0 +1,425 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 6%;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    font-size: 12px;
+}
+
+.icons {
+    font-size: 19px;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    min-height: 400px;
+    background: #f0f2f3;
+    padding: 30px 8%;
+    overflow: hidden;
+}
+
+.hero-content {
+    width: 50%;
+}
+
+.small-title {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    cursor: pointer;
+}
+
+.hero-image {
+    width: 50%;
+    height: 360px;
+}
+
+.hero-image img {
+    height: 100%;
+    object-position: center;
+}
+
+
+.section {
+    padding: 60px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 23px;
+}
+
+.section-heading a,
+.section-heading span {
+    font-size: 11px;
+}
+
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.product img {
+    height: 220px;
+    background: #eee;
+    margin-bottom: 10px;
+}
+
+.product h4 {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.product p {
+    color: #79a9c3;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+.collections {
+    padding: 10px 8% 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.street-banner,
+.mini-banner {
+    position: relative;
+    overflow: hidden;
+    background: #eee;
+}
+
+.street-banner img {
+    height: 430px;
+}
+
+.banner-text {
+    position: absolute;
+    top: 35%;
+    left: 48%;
+    background: rgba(255,255,255,.75);
+    padding: 20px;
+}
+
+.banner-text h2,
+.mini-banner h2 {
+    font-size: 27px;
+}
+
+.banner-text span,
+.mini-banner a {
+    font-size: 10px;
+}
+
+.banner-text p {
+    font-size: 11px;
+    margin: 10px 0;
+}
+
+.side-banners {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mini-banner {
+    height: 205px;
+}
+
+.mini-banner img {
+    height: 100%;
+}
+
+.mini-banner div {
+    position: absolute;
+    right: 8%;
+    top: 35%;
+    background: rgba(255,255,255,.7);
+    padding: 12px;
+}
+
+
+.casual-banner {
+    margin: 0 8%;
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+    background: #eee;
+}
+
+.casual-banner img {
+    height: 100%;
+}
+
+.casual-banner div {
+    position: absolute;
+    top: 30%;
+    left: 48%;
+    background: rgba(255,255,255,.75);
+    padding: 20px;
+}
+
+.casual-banner h1 {
+    font-size: 28px;
+}
+
+.casual-banner p,
+.casual-banner span,
+.casual-banner a {
+    font-size: 11px;
+}
+
+
+.quotes {
+    text-align: center;
+    padding: 60px 15px;
+}
+
+.quotes h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.quotes p {
+    font-size: 13px;
+    color: #777;
+    line-height: 2;
+}
+
+.quotes small {
+    display: block;
+    margin-top: 15px;
+}
+
+
+footer {
+    background: #f4f4f4;
+    padding: 40px;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 28px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .navbar nav {
+        display: none;
+    }
+
+    .icons {
+        font-size: 17px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 35px 6% 0;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 280px;
+        margin-top: 20px;
+    }
+
+    .section {
+        padding: 35px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 19px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 12px;
+    }
+
+    .product img {
+        height: 190px;
+    }
+
+    .product h4 {
+        font-size: 12px;
+    }
+
+    .product p {
+        font-size: 13px;
+    }
+
+    .collections {
+        padding: 0 5% 35px;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .street-banner img {
+        height: 300px;
+    }
+
+    .banner-text {
+        left: 35%;
+        top: 35%;
+        padding: 12px;
+    }
+
+    .banner-text h2 {
+        font-size: 22px;
+    }
+
+    .mini-banner {
+        height: 170px;
+    }
+
+    .mini-banner h2 {
+        font-size: 20px;
+    }
+
+    .casual-banner {
+        margin: 0 5%;
+        height: 200px;
+    }
+
+    .casual-banner div {
+        left: 30%;
+        top: 25%;
+        padding: 10px;
+    }
+
+    .casual-banner h1 {
+        font-size: 19px;
+    }
+
+    .quotes {
+        padding: 40px 15px;
+    }
+
+    .quotes h2 {
+        font-size: 19px;
+    }
+
+    .quotes p {
+        font-size: 11px;
+    }
+
+    .journal {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .journal .product:last-child {
+        display: none;
+    }
+
+    footer {
+        padding: 30px 15px;
+    }
+}
+
+
+@media (max-width: 380px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .product img {
+        height: 155px;
+    }
+
+    .section-heading h2 {
+        font-size: 17px;
+    }
+}
